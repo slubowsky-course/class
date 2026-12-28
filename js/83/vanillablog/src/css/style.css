@@ -1,0 +1,22 @@
+body {
+  width: 80%;
+  margin: auto;
+}
+
+header {
+  text-align: center;
+  padding-bottom: 1em;
+  margin-bottom: 1em;
+  border-bottom: 1px solid black;
+}
+
+header ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.error {
+  text-align: center;
+  color: red;
+}
