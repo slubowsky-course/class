@@ -1,0 +1,11 @@
+.comment {
+  font-size: .75em;
+
+  .body {
+    font-weight: bold;
+  }
+
+  .email {
+    font-style: italic;
+  }
+}

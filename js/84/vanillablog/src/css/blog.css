@@ -1,0 +1,45 @@
+.post {
+  margin-bottom: 0.5em;
+
+  .title {
+    font-weight: bold;
+    font-style: italic;
+  }
+
+  .comments-area {
+    border: 1px solid black;
+  }
+}
+
+.comments {
+  overflow: hidden;
+  /*max-height: 210px;
+  transition: max-height 2s;*/
+
+  interpolate-size: allow-keywords;
+
+  height: auto;
+  visibility: true;
+
+  transition: height 600ms ease-in-out,
+              visibility 600ms
+}
+
+.comments.closed {
+  /*max-height: 0;*/
+
+  height: 0;
+  visibility: hidden;
+}
+
+.comment {
+  font-size: .75em;
+
+  .body {
+    font-weight: bold;
+  }
+
+  .email {
+    font-style: italic;
+  }
+}
